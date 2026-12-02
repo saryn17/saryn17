@@ -23,23 +23,23 @@
   <text x="24" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F2A18">Languages in my repositories</text>
   <text x="376" y="36" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#7A6655"></text>
   <g transform="rotate(-90 88 114)">
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#5A3420" stroke-width="14" stroke-dasharray="149.66 126.80" stroke-dashoffset="0.00"/>
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#D9A870" stroke-width="14" stroke-dasharray="52.11 224.35" stroke-dashoffset="-151.16"/>
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#8A5232" stroke-width="14" stroke-dasharray="25.24 251.22" stroke-dashoffset="-204.77"/>
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#BFA286" stroke-width="14" stroke-dasharray="17.31 259.15" stroke-dashoffset="-231.51"/>
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#2B1A10" stroke-width="14" stroke-dasharray="16.82 259.64" stroke-dashoffset="-250.32"/>
-    <circle cx="88" cy="114" r="44" fill="none" stroke="#B07A4A" stroke-width="14" stroke-dasharray="6.32 270.14" stroke-dashoffset="-268.64"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#5A3420" stroke-width="14" stroke-dasharray="149.48 126.98" stroke-dashoffset="0.00"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#D9A870" stroke-width="14" stroke-dasharray="52.08 224.38" stroke-dashoffset="-150.98"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#8A5232" stroke-width="14" stroke-dasharray="25.21 251.25" stroke-dashoffset="-204.55"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#BFA286" stroke-width="14" stroke-dasharray="17.28 259.18" stroke-dashoffset="-231.26"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#2B1A10" stroke-width="14" stroke-dasharray="17.11 259.35" stroke-dashoffset="-250.04"/>
+    <circle cx="88" cy="114" r="44" fill="none" stroke="#B07A4A" stroke-width="14" stroke-dasharray="6.31 270.15" stroke-dashoffset="-268.65"/>
   </g>
   <circle cx="180" cy="62" r="4" fill="#5A3420" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">TypeScript</text>
-  <text x="376" y="66" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">51.1%</text>
+  <text x="376" y="66" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">51.0%</text>
   <rect x="190" y="70" width="186" height="2" rx="1" fill="#E3D5C2"/>
   <rect x="190" y="70" width="186.00" height="2" rx="1" fill="#5A3420"/>
   <circle cx="180" cy="82" r="4" fill="#D9A870" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">HTML</text>
   <text x="376" y="86" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">18.1%</text>
   <rect x="190" y="90" width="186" height="2" rx="1" fill="#E3D5C2"/>
-  <rect x="190" y="90" width="65.96" height="2" rx="1" fill="#D9A870"/>
+  <rect x="190" y="90" width="66.01" height="2" rx="1" fill="#D9A870"/>
   <circle cx="180" cy="102" r="4" fill="#8A5232" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="106" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">PLpgSQL</text>
   <text x="376" y="106" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">9.0%</text>
@@ -47,14 +47,14 @@
   <rect x="190" y="110" width="32.90" height="2" rx="1" fill="#8A5232"/>
   <circle cx="180" cy="122" r="4" fill="#BFA286" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">Go</text>
-  <text x="376" y="126" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">6.4%</text>
+  <text x="376" y="126" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">6.3%</text>
   <rect x="190" y="130" width="186" height="2" rx="1" fill="#E3D5C2"/>
   <rect x="190" y="130" width="23.14" height="2" rx="1" fill="#BFA286"/>
   <circle cx="180" cy="142" r="4" fill="#2B1A10" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="146" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">JavaScript</text>
-  <text x="376" y="146" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">6.2%</text>
+  <text x="376" y="146" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">6.3%</text>
   <rect x="190" y="150" width="186" height="2" rx="1" fill="#E3D5C2"/>
-  <rect x="190" y="150" width="22.55" height="2" rx="1" fill="#2B1A10"/>
+  <rect x="190" y="150" width="22.92" height="2" rx="1" fill="#2B1A10"/>
   <circle cx="180" cy="162" r="4" fill="#B07A4A" stroke="#D9C7B0" stroke-width="0.5"/>
   <text x="190" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B1A10">GLSL</text>
   <text x="376" y="166" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F2A18">2.6%</text>
